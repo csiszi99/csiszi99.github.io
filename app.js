@@ -18,3 +18,9 @@ document.getElementById('b-theme').onclick = () => {
   root.dataset.theme = dark ? 'light' : 'dark';
   try { localStorage.setItem('hub-theme', root.dataset.theme); } catch {}
 };
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+const install = document.getElementById('b-install');
+let prompt_;
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt_ = e; install.hidden = false; });
+addEventListener('appinstalled', () => { install.hidden = true; });
+install.onclick = async () => { install.hidden = true; await prompt_.prompt(); };
