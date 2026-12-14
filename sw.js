@@ -1,6 +1,6 @@
 // Csak a gyűjtőoldal saját fájljait kezeli; a játékok és más aloldalak kérései érintetlenek.
-const V = 'jatszoter-1';
-const FILES = ['/', '/index.html', '/style.css', '/app.js', '/jatekok.js', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
+const V = 'jatszoter-2';
+const FILES = ['/', '/index.html', '/style.css', '/app.js', '/jatekok.js', '/manifest.webmanifest', '/kocka-192.png', '/kocka-512.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(FILES))); });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
