@@ -1,6 +1,12 @@
 // A játékok listája. Új játék = egy új blokk a lista elejére.
 window.JATEKOK = [
   {
+    nev: "Betűháló",
+    url: "/betuhalo/",
+    leiras: "Szavak a betűtáblán, 2×2-től 7×7-ig: ki talál többet?",
+    mod: "2–8 játékos · szoba"
+  },
+  {
     nev: "Sudoku párbaj",
     url: "/sudoku-parbaj/",
     leiras: "Ugyanaz a feladvány, külön táblán: ki fejti meg előbb?",
